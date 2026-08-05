@@ -1,0 +1,11 @@
+.curriculum-list{display:grid;gap:14px}
+.curriculum-course h2{margin:4px 0 0}
+.curriculum-items{display:grid;gap:8px;margin-top:16px}
+.curriculum-items button{display:grid;grid-template-columns:38px 1fr auto;gap:10px;align-items:center;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);text-align:left}
+.curriculum-items button:hover{border-color:var(--accent);transform:translateY(-1px)}
+.curriculum-number{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--accent) 10%,var(--card));color:var(--accent);font-weight:800}
+.curriculum-items small{display:block;margin-top:4px;color:var(--muted)}
+.curriculum-status{padding:5px 8px;border-radius:999px;background:var(--soft);color:var(--muted);font-size:.75rem;white-space:nowrap}
+.curriculum-status.done{background:color-mix(in srgb,#2f8f5b 12%,var(--card));color:#2f8f5b}
+.curriculum-status.due{background:color-mix(in srgb,#d97706 13%,var(--card));color:#b45309}
+@media(max-width:520px){.curriculum-items button{grid-template-columns:34px 1fr}.curriculum-status{grid-column:2;justify-self:start}}

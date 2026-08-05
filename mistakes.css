@@ -1,0 +1,7 @@
+.mistake-link{border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 8%,var(--card))}
+.mistake-card{margin:12px 0}
+.mistake-card h2{margin:14px 0 8px}
+.mistake-answer{padding:12px 14px;border-radius:14px;margin:8px 0;font-weight:700;line-height:1.55}
+.wrong-answer{background:color-mix(in srgb,#d9534f 11%,var(--card));color:color-mix(in srgb,#d9534f 75%,var(--text))}
+.correct-answer{background:color-mix(in srgb,#2f8f5b 12%,var(--card));color:color-mix(in srgb,#2f8f5b 78%,var(--text))}
+@media(max-width:520px){.mistake-card .row:last-child{align-items:stretch;flex-direction:column}.mistake-card .row:last-child button{width:100%}}

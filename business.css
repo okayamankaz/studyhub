@@ -1,0 +1,8 @@
+.business-link{border:1px solid color-mix(in srgb,#2563eb 38%,transparent);background:color-mix(in srgb,#2563eb 7%,var(--card))}
+.business-intro,.business-result{text-align:center}
+.business-intro .tag{display:inline-flex;margin-bottom:10px}
+.business-question h2{margin:16px 0;line-height:1.5}
+.business-phrase{margin:16px 0;padding:16px;border-radius:16px;background:color-mix(in srgb,#2563eb 9%,var(--card));border-left:4px solid #2563eb}
+.business-phrase span{display:block;color:var(--muted);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.business-phrase b{display:block;margin:8px 0;font-size:1.08rem;line-height:1.5;color:color-mix(in srgb,#2563eb 80%,var(--text))}
+.business-phrase p{margin:0;line-height:1.65}
