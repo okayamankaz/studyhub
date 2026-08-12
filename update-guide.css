@@ -4,4 +4,11 @@
 .update-steps h2{margin:0 0 6px;font-size:1.05rem}
 .update-steps p{margin:0;color:var(--muted);line-height:1.7}
 .update-prompt{padding:14px;border-radius:14px;background:var(--soft);line-height:1.75;font-weight:650;user-select:all}
-@media(min-width:760px){.update-steps{grid-template-columns:1fr 1fr}}
+.update-version{display:grid;gap:10px}
+.update-version button{padding:12px;border-radius:14px;border:0;background:var(--accent,#236b49);color:#fff;font-weight:700}
+.update-version button:disabled{opacity:.6}
+.update-version p{margin:0;font-size:.9rem;line-height:1.6}
+.update-bar{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:16px;background:var(--accent,#236b49);color:#fff;font-weight:650;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.update-bar button{padding:8px 14px;border-radius:12px;border:0;background:#fff;color:var(--accent,#236b49);font-weight:700}
+.update-bar button:disabled{opacity:.7}
+@media(min-width:760px){.update-steps{grid-template-columns:1fr 1fr}.update-bar{left:auto;width:min(420px,calc(100% - 48px))}}
